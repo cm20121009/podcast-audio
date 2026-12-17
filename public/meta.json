@@ -299,11 +299,107 @@
     "album": "不能逃避",
     "uploadedAt": "2026-10-12T12:18:05Z"
   },
+  "144.mp3": {
+    "artist": "chi ka zu ku na",
+    "title": "近づくな",
+    "album": "离我远点",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "145.mp3": {
+    "artist": "nan ka ta ma ta ma too ri ka ka t ta",
+    "title": "何かたまたま通りかかった",
+    "album": "碰巧路过",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "146.mp3": {
+    "artist": "i ssyo ni a ru ki ma senn ka",
+    "title": "一緒に歩きませんか",
+    "album": "我们一起走走吧",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "147.mp3": {
+    "artist": "o so ku na ri ma shi ta",
+    "title": "遅くなりました。",
+    "album": "我来晚了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "148.mp3": {
+    "artist": "asa ta be so bi re cha t te",
+    "title": "早上没来得及吃早饭",
+    "album": "朝食べそびれちゃって",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "149.mp3": {
+    "artist": "na ni ka shi tsu mo nn wa a ri ma su ka",
+    "title": "何か質問はありますか？",
+    "album": "有什么疑问吗",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
   "15.mp3": {
     "artist": "kyo u ryoku shi te ku re na i ka na",
     "title": "協力してくれないかな",
     "album": "你能帮我吗",
     "uploadedAt": "2026-07-30T13:20:35Z"
+  },
+  "150.mp3": {
+    "artist": "koi tsu nan ka me n do ku se e",
+    "title": "こいつ何かめんどくせえ",
+    "album": "这家伙好烦啊",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "151.mp3": {
+    "artist": "Omigoto",
+    "title": "お見事",
+    "album": "干得好",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "152.mp3": {
+    "artist": "a shi fu mi shi te ru ji kan wa na i de sho",
+    "title": "足踏みしてる時間はないでしょ",
+    "album": "已经没有时间止步不前了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "153.mp3": {
+    "artist": "shi nn pa i go to de mo a ru no",
+    "title": "心配事でもあるの？",
+    "album": "你在烦恼些什么吗？",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "154.mp3": {
+    "artist": "te tu da tte a ge ru",
+    "title": "手伝ってあげる",
+    "album": "我来帮你",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "155.mp3": {
+    "artist": "nan ni ga fu mann nann de su ka",
+    "title": "何が不満なんですか？",
+    "album": "你有什么意见吗",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "156.mp3": {
+    "artist": "wa ta shi me za me ma shi ta",
+    "title": "私目覚めました",
+    "album": "我醒悟过来啦",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "157.mp3": {
+    "artist": "ha na shi tte na ni",
+    "title": "話って何",
+    "album": "你想和我说什么？",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "158.mp3": {
+    "artist": "o re shi ro u to ki ra i da ka ra",
+    "title": "俺素人嫌いだから",
+    "album": "我讨厌外行人",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "159.mp3": {
+    "artist": "mo u ko na i de",
+    "title": "もう来ないで",
+    "album": "不要再来了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
   },
   "16.mp3": {
     "artist": "o ji kan yo ro si i de syo u ka",
@@ -311,11 +407,131 @@
     "album": "请问您现在有时间吗？",
     "uploadedAt": "2026-07-30T13:20:35Z"
   },
+  "160.mp3": {
+    "artist": "do u i u ka nn ke I",
+    "title": "どういう関係",
+    "album": "你们什么关系",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "161.mp3": {
+    "artist": "do ku shi nn de su ke do I ma",
+    "title": "独身ですけど今",
+    "album": "我现在单身",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "162.mp3": {
+    "artist": "u nn gi ri yo wa ta shi da tte",
+    "title": "うんぎりよ私だって。",
+    "album": "我也受够了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "163.mp3": {
+    "artist": "ma ta a me de su ne",
+    "title": "また雨ですね",
+    "album": "又下雨了啊",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "164.mp3": {
+    "artist": "ya re ba de ki ru",
+    "title": "やればできる",
+    "album": "只要去做就能做到",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "165.mp3": {
+    "artist": "so nn na ni ji bu nn no ko to se me na i de",
+    "title": "そんなに自分のこと責めないで",
+    "album": "请不要责备自己了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "166.mp3": {
+    "artist": "ko ko ha bo ku ga ha ra u",
+    "title": "ここは僕が払う",
+    "album": "我来付钱",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "167.mp3": {
+    "artist": "chotto miteiru dake desu kara",
+    "title": "ちょっと見ているだけですから",
+    "album": "我只是随便看看",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "168.mp3": {
+    "artist": "mo ha ya hi to to shi te shi kka ku da",
+    "title": "もはや人として失格だ",
+    "album": "你们连做人都不配",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "169.mp3": {
+    "artist": "na nika saga shite ru",
+    "title": "何か探してる？",
+    "album": "在找什么吗？",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
   "17.mp3": {
     "artist": "u nu bo re su gi  jya na i de su ka",
     "title": "うぬぼれすぎじゃないですか",
     "album": "你也太自恋了吧",
     "uploadedAt": "2026-07-30T13:20:35Z"
+  },
+  "170.mp3": {
+    "artist": "ko re ha na i de su",
+    "title": "これはないです",
+    "album": "这太荒唐了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "171.mp3": {
+    "artist": "ha da ka no o jyou sa ma",
+    "title": "裸のお嬢様",
+    "album": "一无所知的大小姐",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "172.mp3": {
+    "artist": "na ni shi ni ki ta no",
+    "title": "何しに来たの？",
+    "album": "你来干什么？",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "173.mp3": {
+    "artist": "Kari o tsukuritakunai",
+    "title": "借りを作りたくない",
+    "album": "我不想欠他人情。",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "174.mp3": {
+    "artist": "O-shigoto nani saretteru n desu ka",
+    "title": "お仕事何されてるんですか。",
+    "album": "你在哪里高就",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "175.mp3": {
+    "artist": "tyo to tu mete",
+    "title": "ちょっと詰めて",
+    "album": "坐过去一点！",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "176.mp3": {
+    "artist": "mo u ji ko u da shi sa",
+    "title": "もう時効だしさ。",
+    "album": "我已经释怀了。",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "177.mp3": {
+    "artist": "i mi wa ka nn nai",
+    "title": "意味分かんない",
+    "album": "真是莫名其妙",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "178.mp3": {
+    "artist": "Kokoro ga susamisugi desu.",
+    "title": "心が荒みすぎです",
+    "album": "你内心太扭曲了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "179.mp3": {
+    "artist": "yappari shoujiki ni iu shika",
+    "title": "やっぱり正直に言うしか",
+    "album": "果然只能说实话了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
   },
   "18.mp3": {
     "artist": "zurui hito desu ne",
@@ -323,11 +539,131 @@
     "album": "你真狡猾啊",
     "uploadedAt": "2026-07-30T13:20:35Z"
   },
+  "180.mp3": {
+    "artist": "he nn ji o ma chi shi te ma su",
+    "title": "返事お待ちしてます",
+    "album": "我等你的答复",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "181.mp3": {
+    "artist": "sore wa... warukatta yo odorokasete",
+    "title": "それは・・・悪かったよ驚かせて",
+    "album": "那…不好意思吓到你了",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "182.mp3": {
+    "artist": "cyo to nu ke ru to i re",
+    "title": "ちょっと抜けるトイレ",
+    "album": "我稍微离开一下 去厕所",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "183.mp3": {
+    "artist": "fu kaii mina i de su yo",
+    "title": "深い意味ないですよ",
+    "album": "没有什么别的意思",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "184.mp3": {
+    "artist": "hi to tsu ka ri ne",
+    "title": "一つ借りね",
+    "album": "欠你个人情",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "185.mp3": {
+    "artist": "a nn ta u wa ki shi ta no",
+    "title": "あんた浮氣したの？",
+    "album": "你出轨了吗？",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "186.mp3": {
+    "artist": "o hi ki to ri o",
+    "title": "お引き取りを",
+    "album": "请回吧",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "187.mp3": {
+    "artist": "Watashi no na o yonde",
+    "title": "私の名を呼んで",
+    "album": "请喊我的名字",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "188.mp3": {
+    "artist": "Kunshi ayauki ni chikayorazu",
+    "title": "君子危うきに近寄らず",
+    "album": "君子不立于危墙之下",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "189.mp3": {
+    "artist": "kantan na mono bakkari nanode",
+    "title": "簡単なものばっかりなので",
+    "album": "只是些很简单的东西",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
   "19.mp3": {
     "artist": "gyaku no tachiba de kangaete miro yo",
     "title": "逆の立場で考えてみるよ！",
     "album": "换个角度来考虑看看！",
     "uploadedAt": "2026-07-30T13:20:35Z"
+  },
+  "190.mp3": {
+    "artist": "re nn ra ku sa ki ko u ka nn shi ma se nn ka",
+    "title": "連絡先交換しませんか？",
+    "album": "能交换一下联系方式吗",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "191.mp3": {
+    "artist": "ma ka shi de kudasai",
+    "title": "任してください",
+    "album": "你放心交给我吧",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "192.mp3": {
+    "artist": "Hakike ga suru hodo",
+    "title": "吐き気がするほど",
+    "album": "恶心的我想吐",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "193.mp3": {
+    "artist": "mo shi ka shi te ji jitsu nano",
+    "title": "もしかして 事実なの？",
+    "album": "这不会是真的吧",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "194.mp3": {
+    "artist": "tu gi ha o go tte ku da sa i ne",
+    "title": "次はおごってくださいね",
+    "album": "下次你请客",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "195.mp3": {
+    "artist": "ha-ya-ku-i-cchi-ma-e",
+    "title": "早く行っちまえ",
+    "album": "赶紧滚",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "196.mp3": {
+    "artist": "Hiyō tai kōka wa batsugun da",
+    "title": "費用対効果は抜群だ",
+    "album": "性价比特别高",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "197.mp3": {
+    "artist": "Su ggoi mu ka tsu i te i ru no",
+    "title": "すっごいムカついているの",
+    "album": "我现在非常火大",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "198.mp3": {
+    "artist": "ya-tte-mi-ta-ma-e",
+    "title": "やってみたまえ",
+    "album": "有本事你就试试看",
+    "uploadedAt": "2026-12-17T11:42:53Z"
+  },
+  "199.mp3": {
+    "artist": "maa nantoka naoseru daro",
+    "title": "まぁなんとか直せるだろ",
+    "album": "总有办法能补救一下的吧",
+    "uploadedAt": "2026-12-17T11:42:53Z"
   },
   "2.mp3": {
     "artist": "wa ta si hare na i ni mo kekkon ni mokyoumi a ri ma se",
@@ -340,6 +676,12 @@
     "title": "私を買いかぶり過ぎです",
     "album": "您太高估我了",
     "uploadedAt": "2026-07-30T13:20:35Z"
+  },
+  "200.mp3": {
+    "artist": "mo tsu ka e na i",
+    "title": "もう使えない！",
+    "album": "真是废物",
+    "uploadedAt": "2026-12-17T11:42:53Z"
   },
   "21.mp3": {
     "artist": "chi kara wo ka si te ku da sa I",
